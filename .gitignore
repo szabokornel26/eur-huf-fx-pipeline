@@ -1,0 +1,61 @@
+# ------------------------
+# Python
+# ------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+*.egg
+*.log
+
+# ------------------------
+# Environment / Secrets
+# ------------------------
+.env
+.env.*
+*.secrets*
+secrets/
+config/secrets/
+**/secrets.yaml
+
+# ------------------------
+# Docker / Airflow Volumes
+# ------------------------
+logs/
+plugins/__pycache__/
+dags/__pycache__/
+spark_jobs/__pycache__/
+
+# Airflow local files
+airflow_home/
+airflow.db
+airflow.cfg
+webserver_config.py
+*.pid
+
+# Docker persistent volumes
+postgres-data/
+postgres/
+redis-data/
+docker-data/
+docker_volume_data/
+
+# ------------------------
+# Data folders (local raw/processed)
+# ------------------------
+data/
+!data/README.md
+
+# ------------------------
+# IDE folders
+# ------------------------
+.vscode/
+.idea/
+.DS_Store
+
+# ------------------------
+# Misc
+# ------------------------
+*.swp
+*.swo
